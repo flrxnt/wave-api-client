@@ -1,3 +1,5 @@
+
+
 # Wave API Client
 
 A TypeScript client for Wave API, providing a simple and type-safe way to interact with [Wave's payment services](https://docs.wave.com/business).
@@ -212,7 +214,7 @@ For detailed documentation, see:
 
 ```bash
 # Clone the repository
-git clone https://github.com/0xc007b/wave-api-client.git
+git clone https://github.com/flrxnt/wave-api-client.git
 cd wave-api-client
 
 # Install dependencies
